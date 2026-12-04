@@ -1,0 +1,291 @@
+# ============================================================================
+# 3 Lines Mono (v0.1.0) — Signature Monospace for 3 lines studio
+# ============================================================================
+# Tuned for herdr (Ghostty) at 14px with ligatures + Nerd Font icons by default.
+#
+# Design DNA:
+#   - Berkeley Mono chassis: 600-unit width, sb 74, grounded symbolMid 315,
+#     square dots, architectural flat-top "3".
+#   - Helvetica Neue soul: tall x-height (532), smoother neo-grotesque curves
+#     (archDepth 166/170), spurred G, standing R, serifless C/c, closed 4,
+#     double-storey a, 10° Swiss mechanical oblique.
+#   - Hermit coding ergonomics: dotted 0, base 1, flat-tailed l, asymmetric i,
+#     flat-hook single-storey g, prominent punctuation (periodSize 150),
+#     breathable leading (1245), strict terminal cell spacing.
+#   - 3 lines studio signature: flat-top "3", triple-bar "===" (≡), tight "///".
+# ============================================================================
+
+[buildPlans.ThreeLinesMono]
+family = "3 Lines Mono"
+spacing = "term"
+serifs = "sans"
+noCvSs = false
+exportGlyphNames = true
+
+[buildPlans.ThreeLinesMono.namingOverride]
+copyright = "Copyright (c) 2026 3 lines studio. Based on Iosevka (Belleve Invis) and IoskeleyMono (Ahmed Hatem)."
+manufacturer = "3 lines studio"
+designer = "3 lines studio"
+description = "Signature daily coding monospace for 3 lines studio: Berkeley Mono chassis, Helvetica Neue clarity, and Hermit ergonomics."
+license = "SIL Open Font License, Version 1.1"
+licenseURL = "https://openfontlicense.org"
+version = "0.1.0"
+vendorIdTag = "3LNS"
+
+[buildPlans.ThreeLinesMono.ligations]
+inherits = "default-calt"
+enables = [
+  "eqeqeq",           # === as 3 crisp parallel lines (≡) — 3 lines signature
+  "exeqeq",           # !== with triple lines (≢)
+  "ltgt-slash-tag",   # </, />, </>
+  "kern-dotty",       # ::, :::, ...
+  "kern-bars",        # //, ///, ||
+  "slash-asterisk",   # /*, */
+]
+
+[buildPlans.ThreeLinesMono.variants.design]
+# --- Digits ---
+zero = "dotted"                    # Calm square-dotted 0 (Hermit/3lines clarity)
+one = "base"                       # Solid base serif: 1 vs l vs I never collide
+two = "straight-neck-serifless"
+three = "flat-top-serifless"       # Signature architectural flat-top 3
+four = "closed-serifless"          # Clean Helvetica Neue closed 4
+five = "upright-flat-serifless"    # Crisp vertical Swiss stem
+six = "open-contour"
+seven = "straight-serifless"
+eight = "two-circles"
+nine = "open-contour"
+
+# --- Uppercase (Helvetica Neue neo-grotesque discipline) ---
+capital-a = "straight-serifless"
+capital-b = "standard-serifless"
+capital-c = "serifless"            # Clean horizontal cuts
+capital-d = "standard-serifless"
+capital-e = "serifless"
+capital-f = "serifless"
+capital-g = "toothed-serifless-hookless"  # Classic Helvetica Neue G with spur
+capital-h = "serifless"
+capital-i = "short-serifed"        # Restrained, unmistakable I
+capital-j = "serifless"
+capital-k = "straight-serifless"   # Clean branching diagonal
+capital-l = "serifless"
+capital-m = "flat-bottom-serifless" # Reaches baseline cleanly
+capital-n = "standard-serifless"
+capital-p = "closed-serifless"
+capital-q = "crossing"
+capital-r = "standing-serifless"   # Iconic Helvetica Neue standing R leg
+capital-s = "serifless"
+capital-t = "serifless"
+capital-u = "toothless-rounded-serifless"
+capital-v = "straight-serifless"
+capital-w = "straight-flat-top-serifless"
+capital-x = "straight-serifless"
+capital-y = "straight-serifless"
+capital-z = "straight-serifless"
+
+# --- Lowercase (Helvetica clarity + Hermit warmth & disambiguation) ---
+a = "double-storey-serifless"      # Classic Helvetica Neue a
+b = "toothed-serifless"
+c = "serifless"
+d = "toothed-serifless"
+e = "flat-crossbar"
+f = "flat-hook-serifless-crossbar-at-x-height"
+g = "single-storey-flat-hook-serifless"  # Signature architectural flat-hook g
+h = "straight-serifless"
+i = "serifed-asymmetric"           # Harmonious asymmetric foot
+j = "flat-hook-serifed"
+k = "straight-serifless"
+l = "serifed-flat-tailed"          # Warm Hermit bottom-right tail
+m = "serifless"
+n = "straight-serifless"
+p = "eared-serifless"
+q = "straight-serifless"
+r = "compact-serifless"            # Warm geometric shoulder
+s = "serifless"
+t = "flat-hook-short-neck2"
+u = "toothed-serifless"
+v = "straight-serifless"
+w = "straight-flat-top-serifless"
+x = "straight-serifless"
+y = "straight-serifless"
+z = "straight-serifless"
+
+# --- Punctuation & Code Symbols (Hermit-inspired prominence) ---
+lower-theta = "oval"
+tittle = "square"
+diacritic-dot = "square"
+punctuation-dot = "square"
+braille-dot = "square"
+tilde = "low"
+asterisk = "hex-mid"
+underscore = "low"
+caret = "high"
+ascii-grave = "straight"
+ascii-single-quote = "straight"
+paren = "normal"                   # Smooth Helvetica curves
+brace = "curly-flat-boundary"      # Crisp geometric-curly braces
+guillemet = "straight"
+number-sign = "slanted"
+ampersand = "closed"
+at = "threefold"
+dollar = "through"
+cent = "through-cap"
+percent = "rings-continuous-slash"
+bar = "natural-slope"
+question = "smooth"
+pilcrow = "high"
+micro-sign = "toothed-serifless"
+decorative-angle-brackets = "middle"
+
+# --- Ligature styling (clean, notchless) ---
+lig-ltgteq = "slanted"
+lig-neq = "slightly-slanted"
+lig-equal-chain = "without-notch"
+lig-hyphen-chain = "without-notch"
+lig-plus-chain = "without-notch"
+lig-double-arrow-bar = "without-notch"
+lig-single-arrow-bar = "without-notch"
+
+# ============================================================================
+# WEIGHTS — Regular calibrated slightly fuller (415) for 14px dark Ghostty
+# ============================================================================
+[buildPlans.ThreeLinesMono.weights.Light]
+shape = 300
+menu = 300
+css = 300
+
+[buildPlans.ThreeLinesMono.weights.Regular]
+shape = 415
+menu = 400
+css = 400
+
+[buildPlans.ThreeLinesMono.weights.Medium]
+shape = 505
+menu = 500
+css = 500
+
+[buildPlans.ThreeLinesMono.weights.SemiBold]
+shape = 600
+menu = 600
+css = 600
+
+[buildPlans.ThreeLinesMono.weights.Bold]
+shape = 700
+menu = 700
+css = 700
+
+# ============================================================================
+# WIDTHS — Berkeley Mono proportion (600 emu)
+# ============================================================================
+[buildPlans.ThreeLinesMono.widths.Normal]
+shape = 600
+menu = 5
+css = "normal"
+
+# ============================================================================
+# SLOPES — Swiss Neo-Grotesque Oblique 10° (mapped to italic for terminals/editors)
+# ============================================================================
+[buildPlans.ThreeLinesMono.slopes.Upright]
+angle = 0
+shape = "upright"
+menu = "upright"
+css = "normal"
+
+[buildPlans.ThreeLinesMono.slopes.Italic]
+angle = 10
+shape = "oblique"
+menu = "italic"
+css = "italic"
+
+# ============================================================================
+# METRICS — Helvetica tall x-height + Hermit punctuation & rhythm on Berkeley grid
+# ============================================================================
+[buildPlans.ThreeLinesMono.metricOverride]
+cap = 692
+xHeight = 532
+ascender = 744
+sb = 74
+
+accentWidth = 185
+accentClearance = 76
+accentHeight = 162
+accentStackOffset = 208
+
+leading = 1245
+symbolMid = 315
+parenSize = 885
+dotSize = 'blend(weight, [300, 120], [400, 134], [700, 152])'
+periodSize = 150
+
+essRatio = 1.04
+essRatioUpper = 1.04
+essRatioLower = 1.04
+essRatioQuestion = 1.04
+archDepth = 166
+smallArchDepth = 170
+
+# ============================================================================
+# WEB VARIANT — Trimmed Latin + symbols for 3 lines studio web & docs (WOFF2)
+# ============================================================================
+[buildPlans.ThreeLinesMonoWeb]
+family = "3 Lines Mono"
+spacing = "normal"
+serifs = "sans"
+noCvSs = true
+exportGlyphNames = false
+
+weights.inherits = "buildPlans.ThreeLinesMono"
+widths.inherits  = "buildPlans.ThreeLinesMono"
+slopes.inherits  = "buildPlans.ThreeLinesMono"
+
+[buildPlans.ThreeLinesMonoWeb.namingOverride]
+copyright = "Copyright (c) 2026 3 lines studio. Based on Iosevka (Belleve Invis) and IoskeleyMono (Ahmed Hatem)."
+manufacturer = "3 lines studio"
+designer = "3 lines studio"
+description = "3 Lines Mono webfont subset for 3 lines studio."
+license = "SIL Open Font License, Version 1.1"
+licenseURL = "https://openfontlicense.org"
+version = "0.1.0"
+vendorIdTag = "3LNS"
+
+[buildPlans.ThreeLinesMonoWeb.ligations]
+inherits = "buildPlans.ThreeLinesMono"
+
+[buildPlans.ThreeLinesMonoWeb.variants]
+inherits = "buildPlans.ThreeLinesMono"
+
+[buildPlans.ThreeLinesMonoWeb.subset.include]
+ranges = [
+  [32, 126],      # Basic Latin
+  [160, 255],     # Latin-1 Supplement
+  [256, 383],     # Latin Extended-A
+  [768, 879],     # Combining Diacritical Marks
+  [8192, 8303],   # General Punctuation
+  [8352, 8383],   # Currency Symbols
+  [8592, 8703],   # Arrows
+  [8704, 8959],   # Mathematical Operators
+  [9472, 9599],   # Box Drawing
+  [9600, 9631],   # Block Elements
+  [9632, 9727],   # Geometric Shapes
+]
+
+[buildPlans.ThreeLinesMonoWeb.metricOverride]
+cap = 692
+xHeight = 532
+ascender = 744
+sb = 74
+accentWidth = 185
+accentClearance = 76
+accentHeight = 162
+accentStackOffset = 208
+leading = 1245
+symbolMid = 315
+parenSize = 885
+dotSize = 'blend(weight, [300, 120], [400, 134], [700, 152])'
+periodSize = 150
+essRatio = 1.04
+essRatioUpper = 1.04
+essRatioLower = 1.04
+essRatioQuestion = 1.04
+archDepth = 166
+smallArchDepth = 170

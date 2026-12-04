@@ -1,0 +1,5 @@
+.cache/
+dist/
+*.zip
+compare.html
+compare-preview.png

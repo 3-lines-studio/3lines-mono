@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>3 Lines Mono v0.1.0 — Specimen</title>
+  <style>
+    @font-face { font-family: "3 Lines Mono"; src: url("dist/ThreeLinesMonoNF/3LinesMono-Light.ttf") format("truetype"); font-weight: 300; font-style: normal; }
+    @font-face { font-family: "3 Lines Mono"; src: url("dist/ThreeLinesMonoNF/3LinesMono-LightItalic.ttf") format("truetype"); font-weight: 300; font-style: italic; }
+    @font-face { font-family: "3 Lines Mono"; src: url("dist/ThreeLinesMonoNF/3LinesMono-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+    @font-face { font-family: "3 Lines Mono"; src: url("dist/ThreeLinesMonoNF/3LinesMono-Italic.ttf") format("truetype"); font-weight: 400; font-style: italic; }
+    @font-face { font-family: "3 Lines Mono"; src: url("dist/ThreeLinesMonoNF/3LinesMono-Medium.ttf") format("truetype"); font-weight: 500; font-style: normal; }
+    @font-face { font-family: "3 Lines Mono"; src: url("dist/ThreeLinesMonoNF/3LinesMono-MediumItalic.ttf") format("truetype"); font-weight: 500; font-style: italic; }
+    @font-face { font-family: "3 Lines Mono"; src: url("dist/ThreeLinesMonoNF/3LinesMono-Semibold.ttf") format("truetype"); font-weight: 600; font-style: normal; }
+    @font-face { font-family: "3 Lines Mono"; src: url("dist/ThreeLinesMonoNF/3LinesMono-SemiboldItalic.ttf") format("truetype"); font-weight: 600; font-style: italic; }
+    @font-face { font-family: "3 Lines Mono"; src: url("dist/ThreeLinesMonoNF/3LinesMono-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; }
+    @font-face { font-family: "3 Lines Mono"; src: url("dist/ThreeLinesMonoNF/3LinesMono-BoldItalic.ttf") format("truetype"); font-weight: 700; font-style: italic; }
+
+    :root {
+      --bg: #0c0e12;
+      --panel: #13171e;
+      --border: #232a36;
+      --fg: #e7ebf2;
+      --muted: #7b8698;
+      --accent: #f5b95b;
+      --kw: #8ab4f8;
+      --fn: #8be0b0;
+      --str: #f3c677;
+      --num: #f28b82;
+      --size: 14px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 36px 40px;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: "3 Lines Mono", monospace;
+      font-feature-settings: "calt" 1;
+      line-height: 1.55;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; display: grid; gap: 18px; }
+    header {
+      display: flex; justify-content: space-between; align-items: flex-end; gap: 16px;
+      border-bottom: 1px solid var(--border); padding-bottom: 16px;
+    }
+    h1 { margin: 0; font-size: 32px; font-weight: 600; letter-spacing: -0.02em; }
+    .tag { font-size: 13px; color: var(--muted); margin-top: 4px; }
+    .badge {
+      font-size: 12px; color: var(--accent); border: 1px solid var(--border);
+      background: var(--panel); padding: 6px 12px; border-radius: 6px;
+    }
+    .card { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 20px 24px; }
+    .label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); margin-bottom: 12px; }
+    .hero-glyphs { font-size: 25px; letter-spacing: 0.03em; line-height: 1.5; }
+    .hero-glyphs .hl { color: var(--accent); }
+    pre { margin: 0; font-family: inherit; font-size: var(--size); line-height: 1.58; }
+    .kw { color: var(--kw); font-style: italic; }
+    .fn { color: var(--fn); font-weight: 500; }
+    .str { color: var(--str); }
+    .num { color: var(--num); }
+    .cm { color: var(--muted); font-style: italic; }
+    .prompt { margin-bottom: 10px; font-size: 13.5px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .weights div { font-size: 15px; padding: 3px 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>3 Lines Mono <span style="font-weight:300;color:var(--muted)">v0.1.0</span></h1>
+        <div class="tag">3 lines studio &middot; Neo-grotesque coding monospace &middot; Ligatures + Nerd Font icons by default</div>
+      </div>
+      <div class="badge">600 emu &middot; xH 532 &middot; Oblique 10&deg; &middot; SIL OFL 1.1</div>
+    </header>
+
+    <div class="card">
+      <div class="label">Character Set &amp; Signature Glyphs</div>
+      <div class="hero-glyphs">
+        <div><span class="hl">0</span>O oQ <span class="hl">1l</span>I i|j <span class="hl">34</span> <span class="hl">GR</span> <span class="hl">ag</span> ()[]{} ;,.:?! <span class="hl">===</span> <span class="hl">!==</span> -&gt; =&gt; &lt;/&gt;</div>
+        <div>ABCDEFGHIJKLMNOPQRSTUVWXYZ &nbsp; 0123456789</div>
+        <div>abcdefghijklmnopqrstuvwxyz &nbsp; +-*/&amp;|~^#@$%&quot;'`</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="label">Daily Code Specimen (14px &middot; Regular 415 + Medium 505 + Swiss Oblique 10&deg; + Nerd Fonts)</div>
+      <div class="prompt">
+        <span style="color:var(--fn)">&#xe5ff; 3lines-mono</span>&nbsp;&nbsp;<span style="color:var(--accent)">&#xe0a0; main</span>&nbsp;&nbsp;<span style="color:var(--kw)">&#xe62b; v0.1.0</span>&nbsp;&nbsp;<span style="color:var(--muted)">&#xf120; ghostty 14px</span>
+      </div>
+      <pre><span class="cm">/// 3 lines studio — neo-grotesque clarity with coding ergonomics</span>
+<span class="kw">export interface</span> StudioFont {
+  <span class="kw">readonly</span> width: <span class="num">600</span>;      <span class="cm">// compact industrial chassis</span>
+  <span class="kw">readonly</span> xHeight: <span class="num">532</span>;    <span class="cm">// Swiss neo-grotesque presence</span>
+  <span class="kw">readonly</span> leading: <span class="num">1245</span>;   <span class="cm">// breathable vertical rhythm</span>
+}
+
+<span class="kw">export function</span> <span class="fn">verify</span>(input: <span class="kw">string</span>): <span class="kw">boolean</span> {
+  <span class="kw">const</span> tokens = [<span class="str">"1lI|"</span>, <span class="str">"0OoQ"</span>, <span class="str">"34GRag"</span>, <span class="str">"3 lines studio"</span>];
+  <span class="kw">for</span> (<span class="kw">const</span> token <span class="kw">of</span> tokens) {
+    <span class="kw">if</span> (input === token || (input.length &gt;= <span class="num">3</span> &amp;&amp; input !== <span class="str">""</span>)) {
+      <span class="kw">return</span> <span class="kw">true</span>;
+    }
+  }
+  <span class="kw">return</span> <span class="kw">false</span>; <span class="cm">// check: ; , . : () [] {} -&gt; =&gt; &lt;/&gt;</span>
+}</pre>
+    </div>
+
+    <div class="grid">
+      <div class="card weights">
+        <div class="label">Weights (Upright)</div>
+        <div style="font-weight:300">300 Light &mdash; 0123456789 3 lines studio</div>
+        <div style="font-weight:400">400 Regular &mdash; 0123456789 3 lines studio</div>
+        <div style="font-weight:500">500 Medium &mdash; 0123456789 3 lines studio</div>
+        <div style="font-weight:600">600 SemiBold &mdash; 0123456789 3 lines studio</div>
+        <div style="font-weight:700">700 Bold &mdash; 0123456789 3 lines studio</div>
+      </div>
+      <div class="card weights">
+        <div class="label">Weights (Oblique 10&deg;)</div>
+        <div style="font-weight:300;font-style:italic">300 Light Oblique &mdash; return x !== 0;</div>
+        <div style="font-weight:400;font-style:italic">400 Regular Oblique &mdash; return x !== 0;</div>
+        <div style="font-weight:500;font-style:italic">500 Medium Oblique &mdash; return x !== 0;</div>
+        <div style="font-weight:600;font-style:italic">600 SemiBold Oblique &mdash; return x !== 0;</div>
+        <div style="font-weight:700;font-style:italic">700 Bold Oblique &mdash; return x !== 0;</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
